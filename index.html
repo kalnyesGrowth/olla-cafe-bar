@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olla Cafe & Bar | Stafford, VA - Pan-Latin Kitchen & Bar</title>
+<meta name="description" content="Olla Cafe & Bar serves authentic pan-Latin cuisine in Stafford, VA. Birria tacos, pupusas, gambas al ajillo, craft cocktails. Family-friendly. Made from scratch daily.">
+<meta property="og:title" content="Olla Cafe & Bar | Stafford's Pan-Latin Kitchen & Bar">
+<meta property="og:description" content="Authentic Latin cuisine from Mexico, El Salvador, Spain & South America. Everything made from scratch. Full bar. Family-friendly.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.pexels.com/photos/2664216/pexels-photo-2664216.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<link rel="canonical" href="https://kalnyesgrowth.github.io/olla-cafe-bar/">
+
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css2?family=fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=nunito-sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Olla Cafe & Bar",
+  "image": "https://images.pexels.com/photos/2664216/pexels-photo-2664216.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2777 Jefferson Davis Hwy, Ste 103",
+    "addressLocality": "Stafford",
+    "addressRegion": "VA",
+    "postalCode": "22554",
+    "addressCountry": "US"
+  },
+  "telephone": "+15406996355",
+  "url": "https://kalnyesgrowth.github.io/olla-cafe-bar/",
+  "servesCuisine": ["Latin American", "Mexican", "Salvadoran", "Spanish"],
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": 470
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "11:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "19:00"}
+  ]
+}
+</script>
+
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow-x: hidden; max-width: 100vw; }
+
+:root {
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'Nunito Sans', sans-serif;
+  --clay: #C1694F;
+  --clay-dark: #A8573F;
+  --saffron: #D4A03C;
+  --saffron-light: #E8C56A;
+  --herb: #5B7F5E;
+  --herb-light: #7FA882;
+  --linen: #F5EDE3;
+  --cocoa: #2E2117;
+  --cocoa-light: #5A4636;
+  --masa: #EAE0D2;
+  --white: #FFFDF9;
+  --text-xs: 0.694rem;
+  --text-sm: 0.833rem;
+  --text-base: 1rem;
+  --text-lg: 1.200rem;
+  --text-xl: 1.440rem;
+  --text-2xl: 1.728rem;
+  --text-3xl: 2.074rem;
+  --text-4xl: 2.488rem;
+  --text-5xl: 2.986rem;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --section-pad: clamp(48px, 8vw, 96px);
+  --radius: 12px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--cocoa);
+  background: var(--linen);
+}
+
+h1, h2, h3, h4 { font-family: var(--font-heading); line-height: 1.15; color: var(--cocoa); }
+h1 { font-size: clamp(2.2rem, 5vw, var(--text-5xl)); font-weight: 700; }
+h2 { font-size: clamp(1.6rem, 4vw, var(--text-4xl)); font-weight: 700; }
+h3 { font-size: clamp(1.2rem, 3vw, var(--text-3xl)); font-weight: 600; }
+h4 { font-size: var(--text-2xl); font-weight: 600; }
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--clay);
+  margin-bottom: var(--space-md);
+}
+
+a { color: var(--clay); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--clay-dark); }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg); }
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: transparent;
+  transition: background 0.3s;
+  padding: var(--space-md) 0;
+}
+nav.scrolled { background: rgba(46, 33, 23, 0.95); }
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+.nav-right { display: flex; align-items: center; gap: var(--space-lg); }
+.nav-phone {
+  color: var(--white);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-phone svg { width: 16px; height: 16px; fill: var(--saffron); }
+.nav-cta {
+  display: inline-block;
+  padding: 10px 24px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--white); color: var(--cocoa); }
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--cocoa);
+  background-image: url('poster.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.hero canvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(to bottom, rgba(26,14,8,0.6) 0%, rgba(26,14,8,0.8) 100%);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 0 var(--space-lg);
+}
+.hero h1 {
+  color: var(--white);
+  margin-bottom: var(--space-md);
+  font-variation-settings: 'opsz' 72;
+  position: relative;
+}
+.steam-container {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 40px;
+  pointer-events: none;
+}
+.steam {
+  position: absolute;
+  bottom: 0;
+  width: 2px;
+  height: 20px;
+  background: rgba(255,253,249,0.15);
+  border-radius: 50%;
+  filter: blur(3px);
+  animation: steam-rise 4s ease-out infinite;
+}
+.steam:nth-child(1) { left: 15px; animation-delay: 0s; animation-duration: 5s; }
+.steam:nth-child(2) { left: 30px; animation-delay: 1.5s; animation-duration: 6s; }
+.steam:nth-child(3) { left: 45px; animation-delay: 3s; animation-duration: 4.5s; }
+@keyframes steam-rise {
+  0% { transform: translateY(0) scaleX(1); opacity: 0; }
+  15% { opacity: 0.3; }
+  50% { transform: translateY(-25px) scaleX(1.5); opacity: 0.15; }
+  100% { transform: translateY(-40px) scaleX(2); opacity: 0; }
+}
+.hero-sub {
+  color: rgba(255,253,249,0.85);
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-xl);
+  font-weight: 400;
+}
+.hero .nav-cta {
+  padding: 14px 36px;
+  font-size: var(--text-base);
+  border-radius: var(--radius);
+}
+
+/* TRUST BAR */
+.trust-bar {
+  background: var(--cocoa);
+  padding: var(--space-lg) 0;
+}
+.trust-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-xl);
+  flex-wrap: wrap;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--masa);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.trust-item svg { width: 20px; height: 20px; fill: var(--saffron); flex-shrink: 0; }
+.trust-sep {
+  width: 1px;
+  height: 24px;
+  background: rgba(234,224,210,0.2);
+}
+
+/* SECTIONS */
+.section { padding: var(--section-pad) 0; }
+.section-linen { background: var(--linen); }
+.section-masa { background: var(--masa); }
+.section-white { background: var(--white); }
+.section-header { text-align: center; margin-bottom: var(--space-2xl); }
+.section-header h2 { margin-bottom: var(--space-md); }
+.section-header p { max-width: 600px; margin: 0 auto; color: var(--cocoa-light); }
+
+/* SIGNATURE DISHES */
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+.dish-card {
+  position: relative;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 1;
+  cursor: pointer;
+}
+.dish-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.dish-card:hover img { transform: scale(1.05); }
+.dish-info {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: var(--space-lg) var(--space-md);
+  background: linear-gradient(to top, rgba(26,14,8,0.85) 0%, transparent 100%);
+  color: var(--white);
+}
+.dish-info h3 {
+  font-size: var(--text-lg);
+  color: var(--white);
+  margin-bottom: 4px;
+}
+.dish-info span {
+  font-size: var(--text-sm);
+  color: var(--saffron-light);
+  font-weight: 600;
+}
+
+/* MENU */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-xl);
+}
+.menu-tab {
+  padding: 10px 20px;
+  border: 2px solid var(--masa);
+  background: transparent;
+  border-radius: 100px;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--cocoa-light);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.menu-tab.active, .menu-tab:hover {
+  background: var(--clay);
+  border-color: var(--clay);
+  color: var(--white);
+}
+.menu-panel { display: none; }
+.menu-panel.active { display: block; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md) var(--space-2xl);
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid rgba(46,33,23,0.08);
+}
+.menu-item-info { flex: 1; padding-right: var(--space-md); }
+.menu-item-name {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  margin-bottom: 4px;
+}
+.menu-item-desc {
+  font-size: var(--text-sm);
+  color: var(--cocoa-light);
+  line-height: 1.5;
+}
+.menu-item-price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--clay);
+  font-size: var(--text-lg);
+  white-space: nowrap;
+}
+
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  align-items: center;
+}
+.about-img {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.about-img img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* PROCESS TIMELINE */
+.timeline {
+  position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--masa);
+}
+.timeline-line {
+  position: absolute;
+  left: 24px;
+  top: 0;
+  width: 2px;
+  height: 0;
+  background: var(--clay);
+  transition: height 0.1s;
+}
+.timeline-step {
+  position: relative;
+  padding: 0 0 var(--space-xl) 64px;
+}
+.timeline-step:last-child { padding-bottom: 0; }
+.timeline-dot {
+  position: absolute;
+  left: 15px;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  background: var(--masa);
+  border: 3px solid var(--clay);
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+.timeline-step.active .timeline-dot { background: var(--clay); }
+.timeline-step h4 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-xs);
+}
+.timeline-step p { color: var(--cocoa-light); }
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+.gallery-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  transition: transform 0.3s;
+}
+.gallery-grid img:hover { transform: scale(1.02); }
+
+/* REVIEWS */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+.review-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+  border-left: 3px solid var(--saffron);
+  box-shadow: 0 2px 16px rgba(46,33,23,0.06);
+}
+.review-stars { display: flex; gap: 2px; margin-bottom: var(--space-sm); }
+.review-stars svg { width: 16px; height: 16px; fill: var(--saffron); }
+.review-text {
+  font-size: var(--text-base);
+  color: var(--cocoa);
+  margin-bottom: var(--space-md);
+  line-height: 1.6;
+  font-style: italic;
+}
+.review-author {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--cocoa-light);
+  font-size: var(--text-sm);
+}
+.review-source { font-size: var(--text-xs); color: var(--cocoa-light); opacity: 0.7; }
+.review-cta {
+  text-align: center;
+  padding: var(--space-lg);
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 16px rgba(46,33,23,0.06);
+}
+.review-cta p { margin-bottom: var(--space-md); color: var(--cocoa-light); }
+.btn-clay {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--clay);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn-clay:hover { background: var(--clay-dark); color: var(--white); }
+
+/* HOURS & LOCATION */
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+}
+.hours-table { width: 100%; border-collapse: collapse; }
+.hours-table tr { border-bottom: 1px solid rgba(46,33,23,0.08); }
+.hours-table td { padding: 12px 0; }
+.hours-table td:last-child { text-align: right; font-weight: 600; }
+.hours-table tr.today { background: rgba(193,105,79,0.08); border-radius: 8px; }
+.hours-table tr.today td { color: var(--clay); font-weight: 700; }
+.location-map iframe { border-radius: var(--radius); width: 100%; height: 300px; border: none; }
+.location-info { margin-top: var(--space-lg); }
+.location-info a { display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm); }
+.location-info svg { width: 18px; height: 18px; fill: var(--clay); flex-shrink: 0; }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+details {
+  border-bottom: 1px solid rgba(46,33,23,0.1);
+  padding: var(--space-md) 0;
+}
+summary {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-lg);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--cocoa);
+}
+summary::after { content: '+'; font-size: var(--text-2xl); color: var(--clay); font-weight: 300; }
+details[open] summary::after { content: '\2212'; }
+details p { padding: var(--space-md) 0 var(--space-sm); color: var(--cocoa-light); line-height: 1.7; }
+
+/* CTA BANNER */
+.cta-banner {
+  background: var(--cocoa);
+  padding: var(--space-3xl) 0;
+  text-align: center;
+}
+.cta-banner h2 { color: var(--white); margin-bottom: var(--space-md); }
+.cta-banner p { color: var(--masa); margin-bottom: var(--space-xl); max-width: 500px; margin-left: auto; margin-right: auto; }
+.cta-banner .cta-actions { display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap; }
+.cta-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 14px 32px;
+  background: var(--clay);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.cta-phone:hover { background: var(--clay-dark); color: var(--white); }
+.cta-phone svg { width: 20px; height: 20px; fill: var(--white); }
+.cta-directions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 14px 32px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  border-radius: var(--radius);
+  font-weight: 700;
+  font-size: var(--text-base);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.cta-directions:hover { background: var(--white); color: var(--cocoa); }
+.cta-directions svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* FOOTER */
+footer {
+  background: #1a0e08;
+  color: var(--masa);
+  padding: var(--space-2xl) 0 var(--space-lg);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-xl);
+}
+.footer-brand { font-family: var(--font-heading); font-size: var(--text-2xl); color: var(--white); margin-bottom: var(--space-md); }
+footer h4 { color: var(--white); font-size: var(--text-base); margin-bottom: var(--space-md); }
+footer p, footer a { font-size: var(--text-sm); color: var(--masa); line-height: 1.8; }
+footer a:hover { color: var(--saffron); }
+.footer-bottom {
+  border-top: 1px solid rgba(234,224,210,0.1);
+  padding-top: var(--space-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-xs);
+  color: rgba(234,224,210,0.5);
+}
+.footer-social { display: flex; gap: var(--space-md); }
+.footer-social a { color: var(--masa); }
+.footer-social a:hover { color: var(--saffron); }
+.footer-social svg { width: 20px; height: 20px; fill: currentColor; }
+
+/* MOBILE STICKY */
+.mobile-sticky {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 90;
+  padding: 12px 16px;
+  gap: 10px;
+  background: var(--cocoa);
+  box-shadow: 0 -2px 16px rgba(0,0,0,0.2);
+}
+.mobile-sticky a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  text-decoration: none;
+}
+.mobile-sticky .sticky-call { background: var(--clay); color: var(--white); }
+.mobile-sticky .sticky-dir { background: var(--herb); color: var(--white); }
+.mobile-sticky svg { width: 18px; height: 18px; fill: var(--white); }
+
+/* LANGUAGE TOGGLE */
+.lang-toggle {
+  position: fixed;
+  bottom: 80px;
+  right: 16px;
+  z-index: 95;
+  background: var(--cocoa);
+  color: var(--white);
+  border: 2px solid var(--saffron);
+  border-radius: 100px;
+  padding: 8px 16px;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.lang-toggle:hover { background: var(--saffron); color: var(--cocoa); }
+
+/* POPUPS */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(26,14,8,0.7);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+}
+.popup-overlay.active { display: flex; }
+.popup {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: var(--space-xl);
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+.popup-close {
+  position: absolute;
+  top: 12px; right: 12px;
+  background: none;
+  border: none;
+  font-size: var(--text-2xl);
+  color: var(--cocoa-light);
+  cursor: pointer;
+}
+.popup h3 { margin-bottom: var(--space-md); }
+.popup p { margin-bottom: var(--space-lg); color: var(--cocoa-light); }
+
+/* MARQUEE */
+.marquee {
+  background: var(--clay);
+  padding: var(--space-md) 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee-track {
+  display: inline-flex;
+  animation: marquee-scroll 30s linear infinite;
+}
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 0 var(--space-xl);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.marquee-dot { width: 6px; height: 6px; background: var(--saffron); border-radius: 50%; }
+@keyframes marquee-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .dishes-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  h1 { font-size: var(--text-3xl); }
+  h2 { font-size: var(--text-2xl); }
+  h3 { font-size: var(--text-xl); }
+  body { font-size: 15px; padding-bottom: 72px; }
+  .mobile-sticky { display: flex; }
+  .nav-phone { display: none; }
+  .nav-cta { padding: 8px 16px; font-size: var(--text-xs); }
+  .dishes-grid { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+  .menu-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-img img { height: 280px; }
+  .location-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid img { height: 200px; }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-xl); }
+  .footer-bottom { flex-direction: column; gap: var(--space-md); text-align: center; }
+  .lang-toggle { bottom: 80px; right: 12px; }
+  .trust-items { gap: var(--space-md); }
+  .trust-sep { display: none; }
+  .cta-banner .cta-actions { flex-direction: column; align-items: center; }
+}
+@media (max-width: 480px) {
+  .dishes-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .menu-tab { padding: 8px 14px; font-size: var(--text-xs); }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">Olla Cafe & Bar</a>
+    <div class="nav-right">
+      <a href="tel:+15406996355" class="nav-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+        (540) 699-6355
+      </a>
+      <a href="tel:+15406996355" class="nav-cta" data-en="Order Now" data-es="Ordenar">Order Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>
+      <div class="steam-container">
+        <div class="steam"></div>
+        <div class="steam"></div>
+        <div class="steam"></div>
+      </div>
+      Olla Cafe & Bar
+    </h1>
+    <p class="hero-sub" data-en="Stafford's Pan-Latin Kitchen & Bar. Made from scratch, served with soul." data-es="La Cocina y Bar Pan-Latina de Stafford. Hecho desde cero, servido con alma.">Stafford's Pan-Latin Kitchen & Bar. Made from scratch, served with soul.</p>
+    <a href="tel:+15406996355" class="nav-cta" data-en="Call to Order" data-es="Llamar para Ordenar">Call to Order</a>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-items">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span data-en="4.7 Google (470 Reviews)" data-es="4.7 Google (470 Resenas)">4.7 Google (470 Reviews)</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        <span data-en="Family-Owned" data-es="Familiar">Family-Owned</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M8.1 13.34l2.83-2.83L3.91 3.5a4 4 0 000 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13l1.47-1.47z"/></svg>
+        <span data-en="Made From Scratch" data-es="Hecho Desde Cero">Made From Scratch</span>
+      </div>
+      <div class="trust-sep"></div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24"><path d="M21 5V3H3v2l8 9v5H6v2h12v-2h-5v-5l8-9zM7.43 7L5.66 5h12.69l-1.78 2H7.43z"/></svg>
+        <span data-en="Full Bar" data-es="Bar Completo">Full Bar</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span> Birria Tacos</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Pupusas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Gambas al Ajillo</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Lomo Saltado</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Homemade Chips & Guac</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Margaritas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Weekend Specials</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Flan</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tres Leches</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Sangria</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Birria Tacos</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Pupusas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Gambas al Ajillo</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Lomo Saltado</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Homemade Chips & Guac</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Margaritas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Weekend Specials</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Flan</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Tres Leches</span>
+    <span class="marquee-item"><span class="marquee-dot"></span> Sangria</span>
+  </div>
+</div>
+
+<!-- SIGNATURE DISHES -->
+<section class="section section-linen" id="dishes">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="From Our Kitchen" data-es="De Nuestra Cocina">From Our Kitchen</p>
+      <h2 data-en="Signature Dishes" data-es="Platos Estrella">Signature Dishes</h2>
+      <p data-en="Flavors from across Latin America, made fresh every day." data-es="Sabores de toda Latinoamerica, hechos frescos cada dia.">Flavors from across Latin America, made fresh every day.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/24182334/pexels-photo-24182334.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Birria Tacos" loading="lazy">
+        <div class="dish-info">
+          <h3>Birria Tacos</h3>
+          <span data-en="Mexican" data-es="Mexicano">Mexican</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/699544/pexels-photo-699544.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Gambas al Ajillo" loading="lazy">
+        <div class="dish-info">
+          <h3>Gambas al Ajillo</h3>
+          <span data-en="Spanish" data-es="Espanol">Spanish</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/5836362/pexels-photo-5836362.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pupusas Revueltas" loading="lazy">
+        <div class="dish-info">
+          <h3>Pupusas Revueltas</h3>
+          <span data-en="Salvadoran" data-es="Salvadoreno">Salvadoran</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="https://images.pexels.com/photos/7227467/pexels-photo-7227467.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Homemade Chips & Guac" loading="lazy">
+        <div class="dish-info">
+          <h3>Chips & Guac</h3>
+          <span data-en="House Favorite" data-es="Favorito de la Casa">House Favorite</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL MENU -->
+<section class="section section-white" id="menu">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Our Menu" data-es="Nuestro Menu">Our Menu</p>
+      <h2 data-en="Taste Latin America" data-es="Prueba Latinoamerica">Taste Latin America</h2>
+    </div>
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" role="tab" aria-selected="true" data-tab="appetizers" data-en="Appetizers" data-es="Aperitivos">Appetizers</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="tacos" data-en="Tacos & Pupusas" data-es="Tacos y Pupusas">Tacos & Pupusas</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="entrees" data-en="Entrees" data-es="Platos Fuertes">Entrees</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="specials" data-en="Chef's Specials" data-es="Especiales del Chef">Chef's Specials</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="drinks" data-en="Drinks" data-es="Bebidas">Drinks</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-tab="desserts" data-en="Desserts" data-es="Postres">Desserts</button>
+    </div>
+
+    <div class="menu-panel active" id="appetizers">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Fried Calamari</div>
+            <div class="menu-item-desc" data-en="Lightly breaded, served with house dipping sauce" data-es="Ligeramente empanizado, servido con salsa de la casa">Lightly breaded, served with house dipping sauce</div>
+          </div>
+          <div class="menu-item-price">$8.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chips & Guacamole</div>
+            <div class="menu-item-desc" data-en="Homemade chips with fresh guacamole" data-es="Chips caseros con guacamole fresco">Homemade chips with fresh guacamole</div>
+          </div>
+          <div class="menu-item-price">$5.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Gambas al Ajillo</div>
+            <div class="menu-item-desc" data-en="Spanish garlic shrimp in butter sauce with bread" data-es="Camarones al ajillo en salsa de mantequilla con pan">Spanish garlic shrimp in butter sauce with bread</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Spanish Wings</div>
+            <div class="menu-item-desc" data-en="Seasoned wings with house Latin spice blend" data-es="Alitas sazonadas con mezcla de especias latinas">Seasoned wings with house Latin spice blend</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chips & Queso</div>
+            <div class="menu-item-desc" data-en="Homemade chips with melted cheese dip" data-es="Chips caseros con queso fundido">Homemade chips with melted cheese dip</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Poutine Fries</div>
+            <div class="menu-item-desc" data-en="Loaded fries with Latin-style toppings" data-es="Papas fritas cargadas con toppings estilo latino">Loaded fries with Latin-style toppings</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="tacos">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Birria Tacos</div>
+            <div class="menu-item-desc" data-en="Slow-cooked beef birria with consomme for dipping" data-es="Birria de res cocida lentamente con consome para mojar">Slow-cooked beef birria with consomme for dipping</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Street Tacos</div>
+            <div class="menu-item-desc" data-en="Authentic street-style tacos with cilantro and onion" data-es="Tacos autenticos estilo calle con cilantro y cebolla">Authentic street-style tacos with cilantro and onion</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Taco de Chorizo</div>
+            <div class="menu-item-desc" data-en="Spiced chorizo with fresh toppings" data-es="Chorizo especiado con toppings frescos">Spiced chorizo with fresh toppings</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Shrimp Tacos</div>
+            <div class="menu-item-desc" data-en="Seasoned shrimp with slaw and chipotle crema" data-es="Camarones sazonados con ensalada y crema de chipotle">Seasoned shrimp with slaw and chipotle crema</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusas de Queso</div>
+            <div class="menu-item-desc" data-en="Salvadoran cheese-filled corn cakes with curtido" data-es="Tortillas salvadorenas rellenas de queso con curtido">Salvadoran cheese-filled corn cakes with curtido</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pupusas Revueltas</div>
+            <div class="menu-item-desc" data-en="Mixed filling pupusas with beans, cheese & chicharron" data-es="Pupusas revueltas con frijoles, queso y chicharron">Mixed filling pupusas with beans, cheese & chicharron</div>
+          </div>
+          <div class="menu-item-price">$2.00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="entrees">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Huevos Rancheros</div>
+            <div class="menu-item-desc" data-en="Ranch-style eggs with beans, crema, queso fresco, plantains & handmade tortillas" data-es="Huevos rancheros con frijoles, crema, queso fresco, platanos y tortillas de mano">Ranch-style eggs with beans, crema, queso fresco, plantains & handmade tortillas</div>
+          </div>
+          <div class="menu-item-price">$8.50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lomo al Caballo</div>
+            <div class="menu-item-desc" data-en="Steak with two fried eggs, beans, potatoes or plantains" data-es="Carne con dos huevos fritos, frijoles, papas o platanos">Steak with two fried eggs, beans, potatoes or plantains</div>
+          </div>
+          <div class="menu-item-price">$10.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Lomo Saltado</div>
+            <div class="menu-item-desc" data-en="Peruvian stir-fried beef with peppers, onions, tomatoes & fries" data-es="Lomo saltado peruano con pimientos, cebollas, tomates y papas fritas">Peruvian stir-fried beef with peppers, onions, tomatoes & fries</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Fajitas Mixtas</div>
+            <div class="menu-item-desc" data-en="Sizzling mixed fajitas with chicken, steak & shrimp" data-es="Fajitas mixtas chisporroteantes con pollo, carne y camarones">Sizzling mixed fajitas with chicken, steak & shrimp</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Olla Parriada</div>
+            <div class="menu-item-desc" data-en="House signature mixed grill platter" data-es="Parrillada mixta de la casa">House signature mixed grill platter</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Quesadilla</div>
+            <div class="menu-item-desc" data-en="Grilled flour tortilla with melted cheese & choice of protein" data-es="Tortilla de harina a la plancha con queso derretido y proteina a elegir">Grilled flour tortilla with melted cheese & choice of protein</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="specials">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Black Squid Ink Paella</div>
+            <div class="menu-item-desc" data-en="Weekend Special. Spanish rice with seafood and squid ink" data-es="Especial de Fin de Semana. Arroz espanol con mariscos y tinta de calamar">Weekend Special. Spanish rice with seafood and squid ink</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Filet Mignon</div>
+            <div class="menu-item-desc" data-en="Weekend Special. Premium cut, chef's preparation" data-es="Especial de Fin de Semana. Corte premium, preparacion del chef">Weekend Special. Premium cut, chef's preparation</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Crab Legs</div>
+            <div class="menu-item-desc" data-en="Weekend Special. Served with drawn butter and sides" data-es="Especial de Fin de Semana. Servido con mantequilla derretida y acompanantes">Weekend Special. Served with drawn butter and sides</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Pork Tenderloin</div>
+            <div class="menu-item-desc" data-en="Weekend Special. Slow-roasted with Latin seasonings" data-es="Especial de Fin de Semana. Asado lentamente con sazon latino">Weekend Special. Slow-roasted with Latin seasonings</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Whole Fish</div>
+            <div class="menu-item-desc" data-en="Weekend Special. Pan-fried whole fish, chef's style" data-es="Especial de Fin de Semana. Pescado entero frito, estilo del chef">Weekend Special. Pan-fried whole fish, chef's style</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="drinks">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Margaritas</div>
+            <div class="menu-item-desc" data-en="Classic, mango, strawberry, or house special" data-es="Clasica, mango, fresa, o especial de la casa">Classic, mango, strawberry, or house special</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Red Wine Sangria</div>
+            <div class="menu-item-desc" data-en="House-made with fresh fruit" data-es="Hecha en casa con fruta fresca">House-made with fresh fruit</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Cafe de Olla</div>
+            <div class="menu-item-desc" data-en="Traditional Mexican cinnamon coffee" data-es="Cafe mexicano tradicional con canela">Traditional Mexican cinnamon coffee</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Horchata</div>
+            <div class="menu-item-desc" data-en="Creamy rice drink with cinnamon" data-es="Bebida cremosa de arroz con canela">Creamy rice drink with cinnamon</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Craft Beer Selection</div>
+            <div class="menu-item-desc" data-en="Rotating taps and bottles. Ask your server" data-es="Grifos y botellas rotativas. Pregunte a su servidor">Rotating taps and bottles. Ask your server</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Strawberry Lemonade</div>
+            <div class="menu-item-desc" data-en="Fresh-squeezed with real strawberries" data-es="Recien exprimida con fresas reales">Fresh-squeezed with real strawberries</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="desserts">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Flan</div>
+            <div class="menu-item-desc" data-en="Traditional caramel custard" data-es="Flan de caramelo tradicional">Traditional caramel custard</div>
+          </div>
+          <div class="menu-item-price">$5.00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tres Leches</div>
+            <div class="menu-item-desc" data-en="Three-milk soaked sponge cake" data-es="Bizcocho empapado en tres leches">Three-milk soaked sponge cake</div>
+          </div>
+          <div class="menu-item-price">Ask</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Arroz con Leche</div>
+            <div class="menu-item-desc" data-en="Creamy rice pudding with cinnamon" data-es="Arroz con leche cremoso con canela">Creamy rice pudding with cinnamon</div>
+          </div>
+          <div class="menu-item-price">$3.00</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section-masa" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <p class="section-label" data-en="Our Story" data-es="Nuestra Historia">Our Story</p>
+        <h2 data-en="More Than Just a Restaurant" data-es="Mas Que un Restaurante">More Than Just a Restaurant</h2>
+        <p style="margin:var(--space-lg) 0; color:var(--cocoa-light)" data-en="'Olla' means 'pot' in Spanish. It represents the heart of every Latin kitchen, where family recipes come together and traditions are passed down through generations." data-es="'Olla' significa 'olla' en espanol. Representa el corazon de cada cocina latina, donde las recetas familiares se unen y las tradiciones se transmiten de generacion en generacion.">"Olla" means "pot" in Spanish. It represents the heart of every Latin kitchen, where family recipes come together and traditions are passed down through generations.</p>
+        <p style="margin-bottom:var(--space-lg); color:var(--cocoa-light)" data-en="At Olla Cafe & Bar, we bring the flavors of Mexico, El Salvador, Spain, Peru, and beyond to Stafford, VA. Every dish is made from scratch using authentic recipes and fresh ingredients. Our full bar complements the menu with craft margaritas, sangria, and a rotating selection of beers." data-es="En Olla Cafe & Bar, traemos los sabores de Mexico, El Salvador, Espana, Peru y mas a Stafford, VA. Cada plato se hace desde cero con recetas autenticas e ingredientes frescos. Nuestro bar completo complementa el menu con margaritas artesanales, sangria y una seleccion rotativa de cervezas.">At Olla Cafe & Bar, we bring the flavors of Mexico, El Salvador, Spain, Peru, and beyond to Stafford, VA. Every dish is made from scratch using authentic recipes and fresh ingredients. Our full bar complements the menu with craft margaritas, sangria, and a rotating selection of beers.</p>
+        <p style="color:var(--cocoa-light)" data-en="Whether you are joining us for a family dinner, a date night, or just a quick lunch, we welcome you like family. Come taste why our regulars call us Stafford's best kept secret." data-es="Ya sea que nos visite para una cena familiar, una noche de cita, o solo un almuerzo rapido, le damos la bienvenida como familia. Venga a probar por que nuestros clientes regulares nos llaman el mejor secreto de Stafford.">Whether you are joining us for a family dinner, a date night, or just a quick lunch, we welcome you like family. Come taste why our regulars call us Stafford's best kept secret.</p>
+      </div>
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/2664216/pexels-photo-2664216.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Latin restaurant interior with warm lighting" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section section-linen" id="process">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="How It Works" data-es="Como Funciona">How It Works</p>
+      <h2 data-en="Your Visit" data-es="Su Visita">Your Visit</h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Browse the Menu" data-es="Explore el Menu">Browse the Menu</h4>
+        <p data-en="Check out our pan-Latin menu featuring dishes from Mexico, El Salvador, Spain, and beyond. Weekend Chef's Specials announced on our social media." data-es="Explore nuestro menu pan-latino con platos de Mexico, El Salvador, Espana y mas. Los especiales del Chef de fin de semana se anuncian en nuestras redes sociales.">Check out our pan-Latin menu featuring dishes from Mexico, El Salvador, Spain, and beyond. Weekend Chef's Specials announced on our social media.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Walk In or Call Ahead" data-es="Visite o Llame">Walk In or Call Ahead</h4>
+        <p data-en="Swing by our Stafford location or call (540) 699-6355 to place a takeout order. Walk-ins always welcome." data-es="Visite nuestra ubicacion en Stafford o llame al (540) 699-6355 para ordenar para llevar. Siempre bienvenidos sin reservacion.">Swing by our Stafford location or call (540) 699-6355 to place a takeout order. Walk-ins always welcome.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Fresh Preparation" data-es="Preparacion Fresca">Fresh Preparation</h4>
+        <p data-en="Every dish is made from scratch when you order. Our kitchen uses authentic recipes and fresh ingredients. Worth the wait." data-es="Cada plato se hace desde cero cuando lo ordena. Nuestra cocina usa recetas autenticas e ingredientes frescos. Vale la pena esperar.">Every dish is made from scratch when you order. Our kitchen uses authentic recipes and fresh ingredients. Worth the wait.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <h4 data-en="Enjoy" data-es="Disfrute">Enjoy</h4>
+        <p data-en="Sit back, sip a margarita or horchata, and enjoy authentic Latin flavors in a warm, family-friendly atmosphere." data-es="Relajese, tome una margarita u horchata, y disfrute de sabores latinos autenticos en un ambiente calido y familiar.">Sit back, sip a margarita or horchata, and enjoy authentic Latin flavors in a warm, family-friendly atmosphere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section-masa" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Gallery" data-es="Galeria">Gallery</p>
+      <h2 data-en="A Taste of Olla" data-es="Un Sabor de Olla">A Taste of Olla</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://images.pexels.com/photos/2087748/pexels-photo-2087748.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Latin food platter" loading="lazy">
+      <img src="https://images.pexels.com/photos/7613568/pexels-photo-7613568.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Latin kitchen cooking" loading="lazy">
+      <img src="https://images.pexels.com/photos/5737247/pexels-photo-5737247.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Colorful cocktails at the bar" loading="lazy">
+      <img src="https://images.pexels.com/photos/4553031/pexels-photo-4553031.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Sizzling fajitas" loading="lazy">
+      <img src="https://images.pexels.com/photos/8633745/pexels-photo-8633745.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Garlic shrimp dish" loading="lazy">
+      <img src="https://images.pexels.com/photos/5908226/pexels-photo-5908226.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fresh guacamole preparation" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section section-linen" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="What People Say" data-es="Lo Que Dicen">What People Say</p>
+      <h2 data-en="Real Reviews" data-es="Resenas Reales">Real Reviews</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Simply the best place to eat in Stafford VA. The food is light years ahead of everything else. We go at least weekly." data-es="Simplemente el mejor lugar para comer en Stafford VA. La comida esta anos luz por delante de todo lo demas. Vamos al menos semanalmente.">"Simply the best place to eat in Stafford VA. The food is light years ahead of everything else. We go at least weekly."</p>
+        <p class="review-author">Eddie D.</p>
+        <p class="review-source">Tripadvisor</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Chips and Guacamole are hand made and awesome. Street tacos are cheap and tasty. Great choices of beer." data-es="Los chips y el guacamole son hechos a mano y increibles. Los tacos de la calle son baratos y sabrosos. Excelentes opciones de cerveza.">"Chips and Guacamole are hand made and awesome. Street tacos are cheap and tasty. Great choices of beer."</p>
+        <p class="review-author">Matthew P.</p>
+        <p class="review-source">Tripadvisor</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Loved this cute spot for its amazing food and especially for their wonderful customer service. The chef even prepared an off-menu dish for us." data-es="Me encanto este lindo lugar por su increible comida y especialmente por su maravilloso servicio al cliente. El chef incluso preparo un plato fuera del menu para nosotros.">"Loved this cute spot for its amazing food and especially for their wonderful customer service. The chef even prepared an off-menu dish for us."</p>
+        <p class="review-author">Natasha Bonilla</p>
+        <p class="review-source">Google</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Spanish wings, chips, guac, and margaritas top notch. Consistently one of the best pan-Latin restaurants in Northern Virginia." data-es="Las alitas espanolas, los chips, el guac y las margaritas de primera. Consistentemente uno de los mejores restaurantes pan-latinos del norte de Virginia.">"Spanish wings, chips, guac, and margaritas top notch. Consistently one of the best pan-Latin restaurants in Northern Virginia."</p>
+        <p class="review-author">J E.</p>
+        <p class="review-source">Tripadvisor</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="FAR from standard. Excellent food, lovely atmosphere. Get the chips!! The homemade chips are the best I have eaten." data-es="LEJOS de lo estandar. Excelente comida, ambiente encantador. Pidan los chips!! Los chips caseros son los mejores que he comido.">"FAR from standard. Excellent food, lovely atmosphere. Get the chips!! The homemade chips are the best I have eaten."</p>
+        <p class="review-author">Michelle F.</p>
+        <p class="review-source">Tripadvisor</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <p class="review-text" data-en="Olla Cafe & BAR ROCKS! Great food and awesome staff! The birria tacos and pupusas are my fave. A true hidden gem." data-es="Olla Cafe y BAR ES INCREIBLE! Excelente comida y personal increible! Los tacos de birria y las pupusas son mis favoritos. Una verdadera joya escondida.">"Olla Cafe & BAR ROCKS! Great food and awesome staff! The birria tacos and pupusas are my fave. A true hidden gem."</p>
+        <p class="review-author">Manuel Munoz</p>
+        <p class="review-source">Google</p>
+      </div>
+    </div>
+    <div class="review-cta">
+      <p data-en="Love Olla? Leave us a review and get 10% off your next visit!" data-es="Te gusta Olla? Dejanos una resena y obtiene 10% de descuento en tu proxima visita!">Love Olla? Leave us a review and get 10% off your next visit!</p>
+      <a href="https://g.page/r/CXVEUvIQOyAiEB0/review" target="_blank" class="btn-clay" data-en="Leave a Google Review" data-es="Dejar una Resena en Google">Leave a Google Review</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section class="section section-white" id="hours">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Visit Us" data-es="Visitenos">Visit Us</p>
+      <h2 data-en="Hours & Location" data-es="Horario y Ubicacion">Hours & Location</h2>
+    </div>
+    <div class="location-grid">
+      <div>
+        <table class="hours-table">
+          <tr><td data-en="Monday" data-es="Lunes">Monday</td><td>11:00 AM - 8:00 PM</td></tr>
+          <tr><td data-en="Tuesday" data-es="Martes">Tuesday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Wednesday" data-es="Miercoles">Wednesday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Thursday" data-es="Jueves">Thursday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Friday" data-es="Viernes">Friday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Saturday" data-es="Sabado">Saturday</td><td>11:00 AM - 9:00 PM</td></tr>
+          <tr><td data-en="Sunday" data-es="Domingo">Sunday</td><td>11:00 AM - 7:00 PM</td></tr>
+        </table>
+        <div class="location-info" style="margin-top:var(--space-xl)">
+          <a href="tel:+15406996355">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+            (540) 699-6355
+          </a>
+          <a href="https://maps.google.com/?q=2777+Jefferson+Davis+Hwy+Ste+103+Stafford+VA+22554" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 019.5 9 2.5 2.5 0 0112 6.5 2.5 2.5 0 0114.5 9a2.5 2.5 0 01-2.5 2.5z"/></svg>
+            2777 Jefferson Davis Hwy, Ste 103, Stafford, VA 22554
+          </a>
+        </div>
+      </div>
+      <div>
+        <iframe title="Map showing Olla Cafe and Bar location in Stafford VA" src="https://www.openstreetmap.org/export/embed.html?bbox=-77.412,38.453,-77.403,38.460&layer=mapnik&marker=38.4567834,-77.4074004" loading="lazy"></iframe>
+        <a href="https://maps.google.com/?q=2777+Jefferson+Davis+Hwy+Ste+103+Stafford+VA+22554" target="_blank" class="btn-clay" style="display:inline-block;margin-top:var(--space-md)" data-en="Open in Google Maps" data-es="Abrir en Google Maps">Open in Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-linen" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label" data-en="Questions" data-es="Preguntas">Questions</p>
+      <h2 data-en="Frequently Asked" data-es="Preguntas Frecuentes">Frequently Asked</h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary data-en="Is Olla just a Mexican restaurant?" data-es="Es Olla solo un restaurante mexicano?">Is Olla just a Mexican restaurant?</summary>
+        <p data-en="Not at all. Olla Cafe & Bar serves pan-Latin cuisine from across Latin America. Our menu features dishes from Mexico, El Salvador, Spain, Peru, and more. From birria tacos to Salvadoran pupusas to Spanish gambas al ajillo, we celebrate the diversity of Latin food." data-es="Para nada. Olla Cafe & Bar sirve cocina pan-latina de toda Latinoamerica. Nuestro menu incluye platos de Mexico, El Salvador, Espana, Peru y mas. Desde tacos de birria hasta pupusas salvadorenas y gambas al ajillo espanolas, celebramos la diversidad de la comida latina.">Not at all. Olla Cafe & Bar serves pan-Latin cuisine from across Latin America. Our menu features dishes from Mexico, El Salvador, Spain, Peru, and more. From birria tacos to Salvadoran pupusas to Spanish gambas al ajillo, we celebrate the diversity of Latin food.</p>
+      </details>
+      <details>
+        <summary data-en="Is Olla kid-friendly?" data-es="Olla es amigable para ninos?">Is Olla kid-friendly?</summary>
+        <p data-en="Absolutely. We are a family restaurant first and foremost. Kids are always welcome and we have options on our menu that appeal to all ages. Many of our regulars come with their entire family." data-es="Absolutamente. Somos un restaurante familiar ante todo. Los ninos siempre son bienvenidos y tenemos opciones en nuestro menu que atraen a todas las edades. Muchos de nuestros clientes regulares vienen con toda su familia.">Absolutely. We are a family restaurant first and foremost. Kids are always welcome and we have options on our menu that appeal to all ages. Many of our regulars come with their entire family.</p>
+      </details>
+      <details>
+        <summary data-en="Why does the food take a bit longer?" data-es="Por que la comida toma un poco mas de tiempo?">Why does the food take a bit longer?</summary>
+        <p data-en="Everything at Olla is made from scratch when you order. We do not use pre-made or frozen ingredients. This means your food takes a few extra minutes, but the freshness and quality are absolutely worth the wait." data-es="Todo en Olla se hace desde cero cuando ordena. No usamos ingredientes pre-hechos o congelados. Esto significa que su comida toma unos minutos extra, pero la frescura y calidad absolutamente valen la pena esperar.">Everything at Olla is made from scratch when you order. We do not use pre-made or frozen ingredients. This means your food takes a few extra minutes, but the freshness and quality are absolutely worth the wait.</p>
+      </details>
+      <details>
+        <summary data-en="Do you have vegetarian or gluten-free options?" data-es="Tienen opciones vegetarianas o sin gluten?">Do you have vegetarian or gluten-free options?</summary>
+        <p data-en="Yes. Our staff is happy to walk you through gluten-free and vegetarian options. Several dishes can be modified to accommodate dietary restrictions. Just ask your server." data-es="Si. Nuestro personal estara encantado de guiarte por las opciones sin gluten y vegetarianas. Varios platos pueden modificarse para acomodar restricciones dieteticas. Solo pregunte a su servidor.">Yes. Our staff is happy to walk you through gluten-free and vegetarian options. Several dishes can be modified to accommodate dietary restrictions. Just ask your server.</p>
+      </details>
+      <details>
+        <summary data-en="What are the Weekend Chef's Specials?" data-es="Cuales son los especiales del Chef de fin de semana?">What are the Weekend Chef's Specials?</summary>
+        <p data-en="Every weekend our chef prepares special dishes not on the regular menu. Past specials include Filet Mignon, Black Squid Ink Paella, Crab Legs, Pork Tenderloin, and Whole Fish. Follow us on Instagram @ollacafeandbar for weekend special announcements." data-es="Cada fin de semana nuestro chef prepara platos especiales que no estan en el menu regular. Especiales pasados incluyen Filete Mignon, Paella de Tinta de Calamar, Patas de Cangrejo, Lomo de Cerdo, y Pescado Entero. Siguenos en Instagram @ollacafeandbar para anuncios de especiales de fin de semana.">Every weekend our chef prepares special dishes not on the regular menu. Past specials include Filet Mignon, Black Squid Ink Paella, Crab Legs, Pork Tenderloin, and Whole Fish. Follow us on Instagram @ollacafeandbar for weekend special announcements.</p>
+      </details>
+      <details>
+        <summary data-en="Do you offer takeout and delivery?" data-es="Ofrecen para llevar y entrega?">Do you offer takeout and delivery?</summary>
+        <p data-en="Yes. Call us at (540) 699-6355 to place a takeout order. We are also available on delivery platforms. Takeout is a great option if you want Olla's fresh flavors at home." data-es="Si. Llamenos al (540) 699-6355 para hacer un pedido para llevar. Tambien estamos disponibles en plataformas de entrega. Para llevar es una gran opcion si quiere los sabores frescos de Olla en casa.">Yes. Call us at (540) 699-6355 to place a takeout order. We are also available on delivery platforms. Takeout is a great option if you want Olla's fresh flavors at home.</p>
+      </details>
+      <details>
+        <summary data-en="Is there parking available?" data-es="Hay estacionamiento disponible?">Is there parking available?</summary>
+        <p data-en="Yes. We are located in a business center with free parking right outside the door. The entrance is accessible and easy to find." data-es="Si. Estamos ubicados en un centro comercial con estacionamiento gratuito justo afuera de la puerta. La entrada es accesible y facil de encontrar.">Yes. We are located in a business center with free parking right outside the door. The entrance is accessible and easy to find.</p>
+      </details>
+      <details>
+        <summary data-en="Do you have a full bar?" data-es="Tienen bar completo?">Do you have a full bar?</summary>
+        <p data-en="Yes. Olla has a full-service bar with craft margaritas, red wine sangria, a rotating selection of beers, and classic cocktails. Our bartender is happy to recommend a drink to pair with your meal." data-es="Si. Olla tiene un bar completo con margaritas artesanales, sangria de vino tinto, una seleccion rotativa de cervezas, y cocteles clasicos. Nuestro barman estara encantado de recomendar una bebida para acompanar su comida.">Yes. Olla has a full-service bar with craft margaritas, red wine sangria, a rotating selection of beers, and classic cocktails. Our bartender is happy to recommend a drink to pair with your meal.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container">
+    <h2 data-en="Stafford's Best Kept Secret" data-es="El Mejor Secreto de Stafford">Stafford's Best Kept Secret</h2>
+    <p data-en="Ready to taste authentic Latin flavors? Come visit us or call to order." data-es="Listo para probar sabores latinos autenticos? Visitenos o llame para ordenar.">Ready to taste authentic Latin flavors? Come visit us or call to order.</p>
+    <div class="cta-actions">
+      <a href="tel:+15406996355" class="cta-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+        (540) 699-6355
+      </a>
+      <a href="https://maps.google.com/?q=2777+Jefferson+Davis+Hwy+Ste+103+Stafford+VA+22554" target="_blank" class="cta-directions">
+        <svg viewBox="0 0 24 24"><path d="M21.71 11.29l-9-9a1 1 0 00-1.42 0l-9 9a1 1 0 000 1.42l9 9a1 1 0 001.42 0l9-9a1 1 0 000-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5L17.5 12 14 14.5z"/></svg>
+        <span data-en="Get Directions" data-es="Obtener Direcciones">Get Directions</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Olla Cafe & Bar</div>
+        <p data-en="Authentic pan-Latin cuisine in Stafford, VA. Flavors from Mexico, El Salvador, Spain, Peru and beyond. Everything made from scratch. Family-friendly. Full bar." data-es="Cocina pan-latina autentica en Stafford, VA. Sabores de Mexico, El Salvador, Espana, Peru y mas. Todo hecho desde cero. Familiar. Bar completo.">Authentic pan-Latin cuisine in Stafford, VA. Flavors from Mexico, El Salvador, Spain, Peru and beyond. Everything made from scratch. Family-friendly. Full bar.</p>
+      </div>
+      <div>
+        <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+        <p>2777 Jefferson Davis Hwy<br>Ste 103, Stafford, VA 22554</p>
+        <p style="margin-top:var(--space-sm)"><a href="tel:+15406996355">(540) 699-6355</a></p>
+      </div>
+      <div>
+        <h4 data-en="Hours" data-es="Horario">Hours</h4>
+        <p>Mon: 11AM - 8PM<br>Tue-Sat: 11AM - 9PM<br>Sun: 11AM - 7PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Olla Cafe & Bar. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/ollacafeandbar/" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/ollacafebar/" target="_blank" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mobile-sticky">
+  <a href="tel:+15406996355" class="sticky-call">
+    <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.02l-2.2 2.19z"/></svg>
+    <span data-en="Call" data-es="Llamar">Call</span>
+  </a>
+  <a href="https://maps.google.com/?q=2777+Jefferson+Davis+Hwy+Ste+103+Stafford+VA+22554" target="_blank" class="sticky-dir">
+    <svg viewBox="0 0 24 24"><path d="M21.71 11.29l-9-9a1 1 0 00-1.42 0l-9 9a1 1 0 000 1.42l9 9a1 1 0 001.42 0l9-9a1 1 0 000-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5L17.5 12 14 14.5z"/></svg>
+    <span data-en="Directions" data-es="Direcciones">Directions</span>
+  </a>
+</div>
+
+<!-- LANGUAGE TOGGLE -->
+<button class="lang-toggle" id="langToggle" aria-label="Switch language to Spanish" aria-pressed="false">ES / EN</button>
+
+<!-- POPUPS -->
+<div class="popup-overlay" id="exitPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="Before You Go..." data-es="Antes de Irte...">Before You Go...</h3>
+    <p data-en="Mention this site when you visit and get 10% off your first order!" data-es="Menciona este sitio cuando nos visites y obtiene 10% de descuento en tu primer pedido!">Mention this site when you visit and get 10% off your first order!</p>
+    <a href="tel:+15406996355" class="btn-clay" data-en="Call to Order" data-es="Llamar para Ordenar">Call to Order</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="scrollPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="People Love Olla" data-es="A la Gente le Encanta Olla">People Love Olla</h3>
+    <p data-en="470+ Google reviews with a 4.7 star rating. Join the community." data-es="470+ resenas en Google con una calificacion de 4.7 estrellas. Unete a la comunidad.">470+ Google reviews with a 4.7 star rating. Join the community.</p>
+    <a href="tel:+15406996355" class="btn-clay" data-en="Reserve Your Table" data-es="Reserva Tu Mesa">Reserve Your Table</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="timedPopup">
+  <div class="popup">
+    <button class="popup-close" onclick="this.parentElement.parentElement.classList.remove('active')">&times;</button>
+    <h3 data-en="Hungry Yet?" data-es="Tienes Hambre?">Hungry Yet?</h3>
+    <p data-en="Give us a call or stop by. Walk-ins welcome, takeout available." data-es="Llamenos o pase por aqui. Bienvenidos sin reservacion, para llevar disponible.">Give us a call or stop by. Walk-ins welcome, takeout available.</p>
+    <a href="tel:+15406996355" class="btn-clay" data-en="Call (540) 699-6355" data-es="Llamar (540) 699-6355">Call (540) 699-6355</a>
+  </div>
+</div>
+
+<script>
+// Canvas hero video renderer
+(function(){
+  const c = document.getElementById('hero-canvas');
+  if(!c) return;
+  const ctx = c.getContext('2d');
+  const v = document.createElement('video');
+  v.muted = true;
+  v.loop = true;
+  v.playsInline = true;
+  v.preload = 'auto';
+  v.src = window.innerWidth < 768 ? 'hero-mobile.mp4' : 'hero.mp4';
+  function resize(){ c.width = c.parentElement.offsetWidth; c.height = c.parentElement.offsetHeight; }
+  function draw(){
+    if(v.readyState >= 2){
+      const vr = v.videoWidth / v.videoHeight;
+      const cr = c.width / c.height;
+      let sw, sh, sx, sy;
+      if(cr > vr){ sw = v.videoWidth; sh = sw / cr; sx = 0; sy = (v.videoHeight - sh) / 2; }
+      else { sh = v.videoHeight; sw = sh * cr; sy = 0; sx = (v.videoWidth - sw) / 2; }
+      ctx.drawImage(v, sx, sy, sw, sh, 0, 0, c.width, c.height);
+    }
+    requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  v.play().catch(()=>{});
+  draw();
+})();
+
+// Nav scroll
+window.addEventListener('scroll', function(){
+  document.querySelector('nav').classList.toggle('scrolled', window.scrollY > 100);
+});
+
+// Menu tabs
+document.querySelectorAll('.menu-tab').forEach(function(tab){
+  tab.addEventListener('click', function(){
+    document.querySelectorAll('.menu-tab').forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+    document.querySelectorAll('.menu-panel').forEach(function(p){ p.classList.remove('active'); });
+    this.classList.add('active');
+    this.setAttribute('aria-selected','true');
+    document.getElementById(this.dataset.tab).classList.add('active');
+  });
+});
+
+// Timeline scroll animation
+(function(){
+  const tl = document.getElementById('timeline');
+  if(!tl) return;
+  const line = tl.querySelector('.timeline-line');
+  const steps = tl.querySelectorAll('.timeline-step');
+  window.addEventListener('scroll', function(){
+    const rect = tl.getBoundingClientRect();
+    const top = rect.top;
+    const h = rect.height;
+    const vh = window.innerHeight;
+    const progress = Math.max(0, Math.min(1, (vh - top) / (vh + h)));
+    line.style.height = (progress * h) + 'px';
+    steps.forEach(function(step){
+      const sr = step.getBoundingClientRect();
+      step.classList.toggle('active', sr.top < vh * 0.7);
+    });
+  });
+})();
+
+// Hours highlight today
+(function(){
+  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const today = days[new Date().getDay()];
+  document.querySelectorAll('.hours-table tr').forEach(function(row){
+    if(row.querySelector('td') && row.querySelector('td').textContent.trim() === today){
+      row.classList.add('today');
+    }
+  });
+})();
+
+// Language toggle
+(function(){
+  let isSpanish = false;
+  const btn = document.getElementById('langToggle');
+  btn.addEventListener('click', function(){
+    isSpanish = !isSpanish;
+    const attr = isSpanish ? 'data-es' : 'data-en';
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      const val = el.getAttribute(attr);
+      if(val) el.textContent = val;
+    });
+    document.documentElement.lang = isSpanish ? 'es' : 'en';
+    btn.setAttribute('aria-pressed', isSpanish ? 'true' : 'false');
+    btn.setAttribute('aria-label', isSpanish ? 'Switch language to English' : 'Switch language to Spanish');
+  });
+})();
+
+// Popups
+(function(){
+  let exitShown = false, scrollShown = false, timedShown = false;
+  document.addEventListener('mouseleave', function(e){
+    if(e.clientY < 0 && !exitShown){ exitShown = true; document.getElementById('exitPopup').classList.add('active'); }
+  });
+  window.addEventListener('scroll', function(){
+    if(!scrollShown && window.scrollY > document.body.scrollHeight * 0.6){
+      scrollShown = true; document.getElementById('scrollPopup').classList.add('active');
+    }
+  });
+  setTimeout(function(){ if(!timedShown){ timedShown = true; document.getElementById('timedPopup').classList.add('active'); } }, 30000);
+  document.querySelectorAll('.popup-overlay').forEach(function(o){
+    o.addEventListener('click', function(e){ if(e.target === o) o.classList.remove('active'); });
+  });
+})();
+</script>
+
+</body>
+</html>
